@@ -26,3 +26,4 @@ D:\dotnet\game.api\obj\Debug\net10.0\refint\game.api.dll
 D:\dotnet\game.api\obj\Debug\net10.0\game.api.pdb
 D:\dotnet\game.api\obj\Debug\net10.0\game.api.genruntimeconfig.cache
 D:\dotnet\game.api\obj\Debug\net10.0\ref\game.api.dll
+D:\dotnet\game.api\obj\Debug\net10.0\game.api.sourcelink.json

@@ -15,6 +15,22 @@ app.MapGet("/games/{id}", (int id) =>
 {
     var game = games.FirstOrDefault(g => g.Id == id);
     return game is not null ? Results.Ok(game) : Results.NotFound();
+}).WithName("GetGameById");
+
+//add new game
+
+app.MapPost("/games", (CreateGameDto newGame) =>
+{
+    var game = new GameDto(
+        Id: games.Max(g => g.Id) + 1,
+        Name: newGame.Name,
+        Genre: newGame.Genre,
+        Publisher: newGame.Publisher,
+        ReleaseDate: newGame.ReleaseDate,
+        Price: newGame.Price
+    );
+    games.Add(game);
+    return Results.Created($"/games/{game.Id}", game);
 });
 
 app.Run();
